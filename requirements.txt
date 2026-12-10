@@ -1,0 +1,20 @@
+# Core Data Engineering
+datasets>=2.19.0,<3
+polars>=1.9.0,<2
+pandera[polars]>=0.19.0,<1
+fsspec>=2024.6.0,<2025
+s3fs>=2024.6.0,<2025
+python-dotenv>=1.0.0,<2
+
+# Audio Processing
+librosa>=0.10.2,<1
+pyloudnorm>=0.1.0,<1
+numpy>=1.26.0,<2
+
+# Query & Testing
+duckdb>=1.0.0,<2
+pytest>=8.2.0,<9
+pytest-asyncio>=0.24.0,<1
+
+# Airflow (optional, for orchestration)
+# apache-airflow>=2.9.0,<3
