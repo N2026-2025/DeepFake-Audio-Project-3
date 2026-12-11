@@ -6,6 +6,18 @@ fsspec>=2024.6.0,<2025
 s3fs>=2024.6.0,<2025
 python-dotenv>=1.0.0,<2
 
+# ML Model & Inference
+scikit-learn>=1.5.0,<2
+scipy>=1.11.0,<2
+joblib>=1.4.0,<2
+fastapi>=0.115.0,<1
+uvicorn>=0.30.0,<1
+python-multipart>=0.0.9,<1
+
+# Python version pins (for reproducibility)
+# PYTHON_VERSION=3.11
+# UVICORN_VERSION=0.30.0
+
 # Audio Processing
 librosa>=0.10.2,<1
 pyloudnorm>=0.1.0,<1

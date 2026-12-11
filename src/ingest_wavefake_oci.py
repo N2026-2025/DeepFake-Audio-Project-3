@@ -353,7 +353,7 @@ def run_wavefake_oci_pipeline(
         raw_label = row.get("real_or_fake", row.get("label", "unknown"))
         label_str = str(raw_label)
         vocoder_arch = str(row.get("vocoder") or row.get("architecture") or label_str)
-        is_real = any(k in label_str.lower() for k in ("real", "bonafide", "ljspeech", "jsut", "0"))
+        is_real = any(k in label_str.lower() for k in ("real", "bonafide", "ljspeech", "jsut", "0")) or label_str.strip().upper() == "R"
         source_type = "bonafide" if is_real else "spoof"
 
         try:

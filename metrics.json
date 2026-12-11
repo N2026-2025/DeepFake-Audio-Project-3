@@ -1,0 +1,61 @@
+{
+  "confusion_matrix": {
+    "tn": 11,
+    "fp": 0,
+    "fn": 0,
+    "tp": 79
+  },
+  "eer": 0.0,
+  "eer_threshold": 0.9027082330898121,
+  "auc_roc": 1.0,
+  "accuracy": 1.0,
+  "classification_report": {
+    "bonafide": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 11.0
+    },
+    "spoof": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 79.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    }
+  },
+  "feature_importances": {
+    "integrated_lufs": 0.07395235041653633,
+    "peak_dbfs": 0.058896847085885155,
+    "crest_factor_db": 0.020177851646636564,
+    "clipped_samples_count": 0.00012591960517515714,
+    "silence_ratio": 0.013638618241575183,
+    "high_freq_rolloff_hz": 0.011169769071513746,
+    "spectral_centroid_hz": 0.01679416464262701,
+    "spectral_flatness": 0.042204856223139596,
+    "vocoder_R": 0.642205019383139,
+    "vocoder_WF1": 0.020115152863442474,
+    "vocoder_WF2": 0.020139822447433404,
+    "vocoder_WF3": 0.017346225169457385,
+    "vocoder_WF4": 0.020401934269707777,
+    "vocoder_WF5": 0.013663858780440777,
+    "vocoder_WF6": 0.011683037938730594,
+    "vocoder_WF7": 0.017484572214559888
+  },
+  "n_test_samples": 90,
+  "n_spoof": 79,
+  "n_bonafide": 11,
+  "per_vocoder": {}
+}
